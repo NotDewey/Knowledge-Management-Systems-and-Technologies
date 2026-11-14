@@ -1,0 +1,44 @@
+QUERY: VPN connection fails after password change
+
+GROUND TRUTH AND RETRIEVAL
+DOC001 truth=1 retrieved=1 TP
+DOC002 truth=1 retrieved=1 TP
+DOC003 truth=1 retrieved=1 TP
+DOC004 truth=1 retrieved=1 TP
+DOC005 truth=0 retrieved=1 FP
+DOC006 truth=0 retrieved=0 TN
+DOC007 truth=0 retrieved=0 TN
+DOC008 truth=0 retrieved=0 TN
+DOC009 truth=0 retrieved=0 TN
+DOC010 truth=0 retrieved=0 TN
+DOC011 truth=0 retrieved=0 TN
+DOC012 truth=0 retrieved=0 TN
+DOC013 truth=0 retrieved=0 TN
+DOC014 truth=0 retrieved=0 TN
+DOC015 truth=0 retrieved=0 TN
+DOC016 truth=0 retrieved=0 TN
+DOC017 truth=0 retrieved=0 TN
+DOC018 truth=0 retrieved=0 TN
+DOC019 truth=0 retrieved=0 TN
+DOC020 truth=0 retrieved=0 TN
+DOC021 truth=0 retrieved=0 TN
+DOC022 truth=0 retrieved=0 TN
+DOC023 truth=0 retrieved=0 TN
+DOC024 truth=0 retrieved=0 TN
+DOC025 truth=0 retrieved=0 TN
+DOC026 truth=1 retrieved=0 FN
+DOC027 truth=0 retrieved=0 TN
+DOC028 truth=0 retrieved=0 TN
+DOC029 truth=0 retrieved=0 TN
+DOC030 truth=0 retrieved=0 TN
+
+METRICS
+{
+  "precision": 0.8,
+  "recall": 0.8,
+  "f1": 0.8
+}
+
+CONFUSION MATRIX [TN FP; FN TP]
+[[24  1]
+ [ 1  4]]

@@ -1,0 +1,31 @@
+id,title,ground_truth,retrieved,outcome,reason
+DOC001,Remote access policy,1,1,TP,Contains corrective steps or applicable access policy for stale credentials.
+DOC002,VPN connection recovery procedure,1,1,TP,Contains corrective steps or applicable access policy for stale credentials.
+DOC003,VPN failure following credential rotation,1,1,TP,Contains corrective steps or applicable access policy for stale credentials.
+DOC004,Remote connection troubleshooting FAQ,1,1,TP,Contains corrective steps or applicable access policy for stale credentials.
+DOC005,Secure remote working workshop,0,1,FP,Prevention training without corrective recovery steps.
+DOC006,Backup retention policy,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC007,File restoration operating procedure,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC008,Backup job failed because storage was full,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC009,Deleted files recovery FAQ,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC010,Quarterly restoration exercise,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC011,Suspicious email reporting policy,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC012,Phishing triage procedure,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC013,Impersonated supplier email incident,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC014,Phishing awareness examples,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC015,Mailbox quarantine incident,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC016,Employee onboarding access procedure,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC017,Employee departure checklist,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC018,New employee cannot activate account,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC019,New starter knowledge guide,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC020,Access request rejected for missing approval,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC021,Production change approval policy,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC022,Change implementation checklist,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC023,Release rolled back after application errors,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC024,Change review learning session,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC025,Change calendar coordination guide,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC026,Stale authentication token recovery,1,0,FN,Contains corrective steps or applicable access policy for stale credentials.
+DOC027,Service ticket prioritization policy,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC028,Escalating an unresolved ticket,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC029,Monitoring alert caused duplicate tickets,0,0,TN,"Addresses another operational need, not this remote access failure."
+DOC030,Writing reusable knowledge articles,0,0,TN,"Addresses another operational need, not this remote access failure."
