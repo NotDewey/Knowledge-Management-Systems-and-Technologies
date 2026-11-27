@@ -1,0 +1,59 @@
+{
+  "corpus_sha256": "2c0ade7d5fc191810bab96447e5ddb958f397663f4197d7019951af6773f222b",
+  "document_count": 30,
+  "vocabulary_size": 2317,
+  "retrieval": {
+    "precision": 0.8,
+    "recall": 0.8,
+    "f1": 0.8
+  },
+  "counts": {
+    "TN": 24,
+    "FP": 1,
+    "FN": 1,
+    "TP": 4
+  },
+  "classification": {
+    "Knowledge/Training": {
+      "precision": 0.5,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.4,
+      "support": 3.0
+    },
+    "Policy/Process": {
+      "precision": 0.16666666666666666,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.2222222222222222,
+      "support": 3.0
+    },
+    "Support/Incidents": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "accuracy": 0.2222222222222222,
+    "macro avg": {
+      "precision": 0.2222222222222222,
+      "recall": 0.2222222222222222,
+      "f1-score": 0.2074074074074074,
+      "support": 9.0
+    },
+    "weighted avg": {
+      "precision": 0.2222222222222222,
+      "recall": 0.2222222222222222,
+      "f1-score": 0.2074074074074074,
+      "support": 9.0
+    }
+  },
+  "graph_nodes": 60,
+  "graph_edges": 149,
+  "environment": {
+    "python": "3.12.14",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2",
+    "networkx": "3.7",
+    "Flask": "3.1.3"
+  }
+}

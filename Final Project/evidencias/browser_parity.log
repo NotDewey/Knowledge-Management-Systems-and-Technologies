@@ -1,0 +1,8 @@
+PASS recommendation parity: Policy/Process seed
+PASS recommendation parity: Support/Incidents seed
+PASS recommendation parity: Free-text query
+PASS chatbot parity: General information
+PASS chatbot parity: Recommendation
+PASS chatbot parity: Free-form interpretation
+PASS chatbot parity: Out-of-domain control
+PASS evaluation rank parity and classifier probability normalization

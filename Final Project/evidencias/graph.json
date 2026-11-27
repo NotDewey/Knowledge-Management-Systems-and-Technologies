@@ -1,0 +1,1074 @@
+{
+  "nodes": [
+    {
+      "id": "DOC001",
+      "label": "Remote access policy",
+      "kind": "document"
+    },
+    {
+      "id": "category:Policy/Process",
+      "label": "Policy/Process",
+      "kind": "category"
+    },
+    {
+      "id": "concept:VPN",
+      "label": "VPN",
+      "kind": "concept"
+    },
+    {
+      "id": "concept:Identity",
+      "label": "Identity",
+      "kind": "concept"
+    },
+    {
+      "id": "concept:Remote work",
+      "label": "Remote work",
+      "kind": "concept"
+    },
+    {
+      "id": "DOC002",
+      "label": "VPN connection recovery procedure",
+      "kind": "document"
+    },
+    {
+      "id": "concept:Recovery",
+      "label": "Recovery",
+      "kind": "concept"
+    },
+    {
+      "id": "DOC003",
+      "label": "VPN failure following credential rotation",
+      "kind": "document"
+    },
+    {
+      "id": "category:Support/Incidents",
+      "label": "Support/Incidents",
+      "kind": "category"
+    },
+    {
+      "id": "concept:Incident",
+      "label": "Incident",
+      "kind": "concept"
+    },
+    {
+      "id": "DOC004",
+      "label": "Remote connection troubleshooting FAQ",
+      "kind": "document"
+    },
+    {
+      "id": "category:Knowledge/Training",
+      "label": "Knowledge/Training",
+      "kind": "category"
+    },
+    {
+      "id": "DOC005",
+      "label": "Secure remote working workshop",
+      "kind": "document"
+    },
+    {
+      "id": "concept:Training",
+      "label": "Training",
+      "kind": "concept"
+    },
+    {
+      "id": "DOC006",
+      "label": "Backup retention policy",
+      "kind": "document"
+    },
+    {
+      "id": "concept:Backup",
+      "label": "Backup",
+      "kind": "concept"
+    },
+    {
+      "id": "concept:Retention",
+      "label": "Retention",
+      "kind": "concept"
+    },
+    {
+      "id": "DOC007",
+      "label": "File restoration operating procedure",
+      "kind": "document"
+    },
+    {
+      "id": "concept:Approval",
+      "label": "Approval",
+      "kind": "concept"
+    },
+    {
+      "id": "DOC008",
+      "label": "Backup job failed because storage was full",
+      "kind": "document"
+    },
+    {
+      "id": "concept:Storage",
+      "label": "Storage",
+      "kind": "concept"
+    },
+    {
+      "id": "DOC009",
+      "label": "Deleted files recovery FAQ",
+      "kind": "document"
+    },
+    {
+      "id": "DOC010",
+      "label": "Quarterly restoration exercise",
+      "kind": "document"
+    },
+    {
+      "id": "DOC011",
+      "label": "Suspicious email reporting policy",
+      "kind": "document"
+    },
+    {
+      "id": "concept:Phishing",
+      "label": "Phishing",
+      "kind": "concept"
+    },
+    {
+      "id": "concept:Reporting",
+      "label": "Reporting",
+      "kind": "concept"
+    },
+    {
+      "id": "DOC012",
+      "label": "Phishing triage procedure",
+      "kind": "document"
+    },
+    {
+      "id": "concept:Containment",
+      "label": "Containment",
+      "kind": "concept"
+    },
+    {
+      "id": "DOC013",
+      "label": "Impersonated supplier email incident",
+      "kind": "document"
+    },
+    {
+      "id": "DOC014",
+      "label": "Phishing awareness examples",
+      "kind": "document"
+    },
+    {
+      "id": "DOC015",
+      "label": "Mailbox quarantine incident",
+      "kind": "document"
+    },
+    {
+      "id": "concept:Mail",
+      "label": "Mail",
+      "kind": "concept"
+    },
+    {
+      "id": "DOC016",
+      "label": "Employee onboarding access procedure",
+      "kind": "document"
+    },
+    {
+      "id": "concept:Onboarding",
+      "label": "Onboarding",
+      "kind": "concept"
+    },
+    {
+      "id": "DOC017",
+      "label": "Employee departure checklist",
+      "kind": "document"
+    },
+    {
+      "id": "concept:Offboarding",
+      "label": "Offboarding",
+      "kind": "concept"
+    },
+    {
+      "id": "DOC018",
+      "label": "New employee cannot activate account",
+      "kind": "document"
+    },
+    {
+      "id": "DOC019",
+      "label": "New starter knowledge guide",
+      "kind": "document"
+    },
+    {
+      "id": "concept:Knowledge",
+      "label": "Knowledge",
+      "kind": "concept"
+    },
+    {
+      "id": "DOC020",
+      "label": "Access request rejected for missing approval",
+      "kind": "document"
+    },
+    {
+      "id": "DOC021",
+      "label": "Production change approval policy",
+      "kind": "document"
+    },
+    {
+      "id": "concept:Change",
+      "label": "Change",
+      "kind": "concept"
+    },
+    {
+      "id": "concept:Rollback",
+      "label": "Rollback",
+      "kind": "concept"
+    },
+    {
+      "id": "DOC022",
+      "label": "Change implementation checklist",
+      "kind": "document"
+    },
+    {
+      "id": "concept:Validation",
+      "label": "Validation",
+      "kind": "concept"
+    },
+    {
+      "id": "DOC023",
+      "label": "Release rolled back after application errors",
+      "kind": "document"
+    },
+    {
+      "id": "DOC024",
+      "label": "Change review learning session",
+      "kind": "document"
+    },
+    {
+      "id": "DOC025",
+      "label": "Change calendar coordination guide",
+      "kind": "document"
+    },
+    {
+      "id": "concept:Calendar",
+      "label": "Calendar",
+      "kind": "concept"
+    },
+    {
+      "id": "DOC026",
+      "label": "Stale authentication token recovery",
+      "kind": "document"
+    },
+    {
+      "id": "concept:Authentication",
+      "label": "Authentication",
+      "kind": "concept"
+    },
+    {
+      "id": "DOC027",
+      "label": "Service ticket prioritization policy",
+      "kind": "document"
+    },
+    {
+      "id": "concept:SLA",
+      "label": "SLA",
+      "kind": "concept"
+    },
+    {
+      "id": "concept:Priority",
+      "label": "Priority",
+      "kind": "concept"
+    },
+    {
+      "id": "concept:Escalation",
+      "label": "Escalation",
+      "kind": "concept"
+    },
+    {
+      "id": "DOC028",
+      "label": "Escalating an unresolved ticket",
+      "kind": "document"
+    },
+    {
+      "id": "DOC029",
+      "label": "Monitoring alert caused duplicate tickets",
+      "kind": "document"
+    },
+    {
+      "id": "concept:Monitoring",
+      "label": "Monitoring",
+      "kind": "concept"
+    },
+    {
+      "id": "DOC030",
+      "label": "Writing reusable knowledge articles",
+      "kind": "document"
+    },
+    {
+      "id": "concept:Review",
+      "label": "Review",
+      "kind": "concept"
+    }
+  ],
+  "edges": [
+    {
+      "source": "DOC001",
+      "target": "category:Policy/Process",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "DOC001",
+      "target": "concept:VPN",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC001",
+      "target": "concept:Identity",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC001",
+      "target": "concept:Remote work",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC001",
+      "target": "DOC002",
+      "relation": "lexically_similar",
+      "weight": 0.16933224411728345
+    },
+    {
+      "source": "DOC001",
+      "target": "DOC003",
+      "relation": "lexically_similar",
+      "weight": 0.1403552076645565
+    },
+    {
+      "source": "DOC001",
+      "target": "DOC004",
+      "relation": "lexically_similar",
+      "weight": 0.12871399566043795
+    },
+    {
+      "source": "DOC001",
+      "target": "DOC005",
+      "relation": "lexically_similar",
+      "weight": 0.11031718580228946
+    },
+    {
+      "source": "category:Policy/Process",
+      "target": "DOC002",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Policy/Process",
+      "target": "DOC006",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Policy/Process",
+      "target": "DOC007",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Policy/Process",
+      "target": "DOC011",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Policy/Process",
+      "target": "DOC012",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Policy/Process",
+      "target": "DOC016",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Policy/Process",
+      "target": "DOC017",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Policy/Process",
+      "target": "DOC021",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Policy/Process",
+      "target": "DOC022",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Policy/Process",
+      "target": "DOC027",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "concept:VPN",
+      "target": "DOC002",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:VPN",
+      "target": "DOC003",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:VPN",
+      "target": "DOC004",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:VPN",
+      "target": "DOC005",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Identity",
+      "target": "DOC002",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Identity",
+      "target": "DOC003",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Identity",
+      "target": "DOC004",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Identity",
+      "target": "DOC011",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Identity",
+      "target": "DOC014",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Identity",
+      "target": "DOC016",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Identity",
+      "target": "DOC017",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Identity",
+      "target": "DOC018",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Identity",
+      "target": "DOC026",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Identity",
+      "target": "concept:Authentication",
+      "relation": "related_concept"
+    },
+    {
+      "source": "concept:Identity",
+      "target": "concept:Onboarding",
+      "relation": "related_concept"
+    },
+    {
+      "source": "concept:Remote work",
+      "target": "DOC005",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC002",
+      "target": "concept:Recovery",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC002",
+      "target": "DOC004",
+      "relation": "lexically_similar",
+      "weight": 0.19294863620435834
+    },
+    {
+      "source": "DOC002",
+      "target": "DOC003",
+      "relation": "lexically_similar",
+      "weight": 0.17986005705783195
+    },
+    {
+      "source": "concept:Recovery",
+      "target": "DOC004",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Recovery",
+      "target": "DOC006",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Recovery",
+      "target": "DOC007",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Recovery",
+      "target": "DOC009",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Recovery",
+      "target": "DOC010",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Recovery",
+      "target": "DOC026",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Recovery",
+      "target": "concept:Backup",
+      "relation": "related_concept"
+    },
+    {
+      "source": "DOC003",
+      "target": "category:Support/Incidents",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "DOC003",
+      "target": "concept:Incident",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC003",
+      "target": "DOC005",
+      "relation": "lexically_similar",
+      "weight": 0.10557700059720357
+    },
+    {
+      "source": "category:Support/Incidents",
+      "target": "DOC008",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Support/Incidents",
+      "target": "DOC013",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Support/Incidents",
+      "target": "DOC015",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Support/Incidents",
+      "target": "DOC018",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Support/Incidents",
+      "target": "DOC020",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Support/Incidents",
+      "target": "DOC023",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Support/Incidents",
+      "target": "DOC026",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Support/Incidents",
+      "target": "DOC029",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "concept:Incident",
+      "target": "DOC008",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Incident",
+      "target": "DOC013",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Incident",
+      "target": "DOC015",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Incident",
+      "target": "DOC018",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Incident",
+      "target": "DOC020",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Incident",
+      "target": "DOC023",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Incident",
+      "target": "DOC029",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC004",
+      "target": "category:Knowledge/Training",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Knowledge/Training",
+      "target": "DOC005",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Knowledge/Training",
+      "target": "DOC009",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Knowledge/Training",
+      "target": "DOC010",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Knowledge/Training",
+      "target": "DOC014",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Knowledge/Training",
+      "target": "DOC019",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Knowledge/Training",
+      "target": "DOC024",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Knowledge/Training",
+      "target": "DOC025",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Knowledge/Training",
+      "target": "DOC028",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "category:Knowledge/Training",
+      "target": "DOC030",
+      "relation": "belongs_to"
+    },
+    {
+      "source": "DOC005",
+      "target": "concept:Training",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Training",
+      "target": "DOC009",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Training",
+      "target": "DOC010",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Training",
+      "target": "DOC014",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Training",
+      "target": "DOC019",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Training",
+      "target": "DOC024",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Training",
+      "target": "DOC030",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC006",
+      "target": "concept:Backup",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC006",
+      "target": "concept:Retention",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC006",
+      "target": "DOC010",
+      "relation": "lexically_similar",
+      "weight": 0.10866076009375063
+    },
+    {
+      "source": "DOC006",
+      "target": "DOC009",
+      "relation": "lexically_similar",
+      "weight": 0.10649208301897256
+    },
+    {
+      "source": "concept:Backup",
+      "target": "DOC007",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Backup",
+      "target": "DOC008",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Backup",
+      "target": "DOC009",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Backup",
+      "target": "DOC010",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC007",
+      "target": "concept:Approval",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC007",
+      "target": "DOC009",
+      "relation": "lexically_similar",
+      "weight": 0.2089479455669757
+    },
+    {
+      "source": "DOC007",
+      "target": "DOC010",
+      "relation": "lexically_similar",
+      "weight": 0.14801328289416787
+    },
+    {
+      "source": "concept:Approval",
+      "target": "DOC016",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Approval",
+      "target": "DOC017",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Approval",
+      "target": "DOC020",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Approval",
+      "target": "DOC021",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC008",
+      "target": "concept:Storage",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC009",
+      "target": "DOC010",
+      "relation": "lexically_similar",
+      "weight": 0.11790921249430855
+    },
+    {
+      "source": "DOC011",
+      "target": "concept:Phishing",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC011",
+      "target": "concept:Reporting",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC011",
+      "target": "DOC014",
+      "relation": "lexically_similar",
+      "weight": 0.12492366672960319
+    },
+    {
+      "source": "DOC011",
+      "target": "DOC012",
+      "relation": "lexically_similar",
+      "weight": 0.11216672331242127
+    },
+    {
+      "source": "DOC011",
+      "target": "DOC013",
+      "relation": "lexically_similar",
+      "weight": 0.10699088374979084
+    },
+    {
+      "source": "concept:Phishing",
+      "target": "DOC012",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Phishing",
+      "target": "DOC013",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Phishing",
+      "target": "DOC014",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Phishing",
+      "target": "DOC015",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Phishing",
+      "target": "concept:Containment",
+      "relation": "related_concept"
+    },
+    {
+      "source": "concept:Reporting",
+      "target": "DOC012",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC012",
+      "target": "concept:Containment",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC012",
+      "target": "DOC013",
+      "relation": "lexically_similar",
+      "weight": 0.14820444404704913
+    },
+    {
+      "source": "concept:Containment",
+      "target": "DOC013",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC015",
+      "target": "concept:Mail",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC016",
+      "target": "concept:Onboarding",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC016",
+      "target": "DOC018",
+      "relation": "lexically_similar",
+      "weight": 0.1810269895261533
+    },
+    {
+      "source": "DOC016",
+      "target": "DOC020",
+      "relation": "lexically_similar",
+      "weight": 0.11979246579396918
+    },
+    {
+      "source": "concept:Onboarding",
+      "target": "DOC018",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Onboarding",
+      "target": "DOC019",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Onboarding",
+      "target": "DOC020",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC017",
+      "target": "concept:Offboarding",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC018",
+      "target": "DOC020",
+      "relation": "lexically_similar",
+      "weight": 0.12042639009386234
+    },
+    {
+      "source": "DOC019",
+      "target": "concept:Knowledge",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Knowledge",
+      "target": "DOC025",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Knowledge",
+      "target": "DOC028",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Knowledge",
+      "target": "DOC029",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Knowledge",
+      "target": "DOC030",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC021",
+      "target": "concept:Change",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC021",
+      "target": "concept:Rollback",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC021",
+      "target": "DOC022",
+      "relation": "lexically_similar",
+      "weight": 0.14422497596997857
+    },
+    {
+      "source": "DOC021",
+      "target": "DOC025",
+      "relation": "lexically_similar",
+      "weight": 0.12734881919027077
+    },
+    {
+      "source": "DOC021",
+      "target": "DOC024",
+      "relation": "lexically_similar",
+      "weight": 0.10087808505875012
+    },
+    {
+      "source": "concept:Change",
+      "target": "DOC022",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Change",
+      "target": "DOC023",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Change",
+      "target": "DOC024",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Change",
+      "target": "DOC025",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Change",
+      "target": "concept:Rollback",
+      "relation": "related_concept"
+    },
+    {
+      "source": "concept:Rollback",
+      "target": "DOC022",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:Rollback",
+      "target": "DOC023",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC022",
+      "target": "concept:Validation",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC022",
+      "target": "DOC023",
+      "relation": "lexically_similar",
+      "weight": 0.11224632555535058
+    },
+    {
+      "source": "concept:Validation",
+      "target": "DOC024",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC025",
+      "target": "concept:Calendar",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC026",
+      "target": "concept:Authentication",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC027",
+      "target": "concept:SLA",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC027",
+      "target": "concept:Priority",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC027",
+      "target": "concept:Escalation",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:SLA",
+      "target": "DOC028",
+      "relation": "mentions"
+    },
+    {
+      "source": "concept:SLA",
+      "target": "concept:Escalation",
+      "relation": "related_concept"
+    },
+    {
+      "source": "concept:Escalation",
+      "target": "DOC028",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC029",
+      "target": "concept:Monitoring",
+      "relation": "mentions"
+    },
+    {
+      "source": "DOC030",
+      "target": "concept:Review",
+      "relation": "mentions"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+[
+  {
+    "type": "General information",
+    "question": "What is DOC006 about?",
+    "expected": "The answer should describe the backup policy and cite DOC006.",
+    "mode": "general",
+    "answer": "Evidence from the simulated Nexo knowledge base:\n[DOC006] Nexo retains daily encrypted backups of customer working files for thirty days and monthly recovery points for twelve months. The backup owner reviews job completion every business morning.",
+    "sources": [
+      {
+        "id": "DOC006",
+        "title": "Backup retention policy",
+        "text": "Nexo retains daily encrypted backups of customer working files for thirty days and monthly recovery points for twelve months. The backup owner reviews job completion every business morning. A failed backup requires an incident ticket and a rerun after the underlying storage problem is corrected. Deletion requests must respect contractual retention requirements. Restoration uses a separate destination so that recovered files do not overwrite current data. An authorized customer representative approves access to recovered content. This fictional policy defines the retention schedule used by the prototype and is not an actual customer agreement.",
+        "category": "Policy/Process",
+        "topic": "Backup",
+        "concepts": "Backup,Retention,Recovery",
+        "owner": "Nexo knowledge team",
+        "version": "1.0",
+        "review_date": "2026-10-26",
+        "source": "Original simulated course corpus",
+        "score": 1.0
+      }
+    ],
+    "abstained": false
+  },
+  {
+    "type": "Recommendation",
+    "question": "What documents are related to DOC002?",
+    "expected": "The answer should list five distinct related documents, excluding DOC002, with similarity scores.",
+    "mode": "recommendation",
+    "answer": "Related documents ranked by TF-IDF cosine similarity:\n[DOC004] Remote connection troubleshooting FAQ (cosine 0.1929)\n[DOC003] VPN failure following credential rotation (cosine 0.1799)\n[DOC001] Remote access policy (cosine 0.1693)\n[DOC026] Stale authentication token recovery (cosine 0.0965)\n[DOC005] Secure remote working workshop (cosine 0.0725)",
+    "sources": [
+      {
+        "id": "DOC004",
+        "title": "Remote connection troubleshooting FAQ",
+        "text": "Question: why does my VPN connection fail after I update my password? The VPN client may still hold the old login information. Sign out, remove the stored password, and sign in again with the new password and the multifactor code. Question: should I reinstall the application immediately? Start with an account check and a client restart. Reinstallation requires service desk guidance. Question: what evidence should I provide? Include the VPN error, time of failure, client version, and whether ordinary internet access works. Do not include passwords in screenshots.",
+        "category": "Knowledge/Training",
+        "topic": "Remote access",
+        "concepts": "VPN,Identity,Recovery",
+        "owner": "Nexo knowledge team",
+        "version": "1.0",
+        "review_date": "2026-10-26",
+        "source": "Original simulated course corpus",
+        "score": 0.19294863620435834
+      },
+      {
+        "id": "DOC003",
+        "title": "VPN failure following credential rotation",
+        "text": "A remote employee reported a failed VPN connection immediately after a password change. The client continued sending a saved password and produced repeated login errors. The analyst confirmed internet access and found that the account was active. Signing out, clearing the cached VPN password, and completing a fresh login restored the connection. The analyst recorded the error message and the successful recovery in the ticket. No network outage occurred. The incident review recommends linking the VPN connection recovery procedure from every password rotation notice.",
+        "category": "Support/Incidents",
+        "topic": "Remote access",
+        "concepts": "VPN,Identity,Incident",
+        "owner": "Nexo knowledge team",
+        "version": "1.0",
+        "review_date": "2026-10-26",
+        "source": "Original simulated course corpus",
+        "score": 0.17986005705783195
+      },
+      {
+        "id": "DOC001",
+        "title": "Remote access policy",
+        "text": "This policy governs VPN access for remote employees. A valid company account, a managed laptop, and multifactor authentication are required before a VPN connection can start. When a password changes, staff must sign out of the VPN client and remove the saved password before another login. Only approved remote work locations may connect. The service desk verifies the account status before escalating a failed connection to the network team. Access requests require manager approval and a recorded expiry date. The policy owner reviews remote access every quarter.",
+        "category": "Policy/Process",
+        "topic": "Remote access",
+        "concepts": "VPN,Identity,Remote work",
+        "owner": "Nexo knowledge team",
+        "version": "1.0",
+        "review_date": "2026-10-26",
+        "source": "Original simulated course corpus",
+        "score": 0.16933224411728345
+      },
+      {
+        "id": "DOC026",
+        "title": "Stale authentication token recovery",
+        "text": "A worker lost access to the corporate tunnel after rotating a secret. The authentication agent reused a stale token from a previous session. The recovery runbook calls for terminating the agent session, removing cached credentials, and authenticating again with the current secret and a second factor. The operator verifies the identity status before attempting another connection. This runbook applies to the same remote access failure described by the VPN recovery procedure, but deliberately uses alternate terminology to test lexical retrieval. Escalate after two unsuccessful attempts.",
+        "category": "Support/Incidents",
+        "topic": "Service operations",
+        "concepts": "Identity,Recovery,Authentication",
+        "owner": "Nexo knowledge team",
+        "version": "1.0",
+        "review_date": "2026-10-26",
+        "source": "Original simulated course corpus",
+        "score": 0.09652298687936062
+      },
+      {
+        "id": "DOC005",
+        "title": "Secure remote working workshop",
+        "text": "The remote working workshop explains why employees use a VPN connection when working away from the office. Participants practice a login on a managed laptop and discuss password hygiene, screen locking, and safe handling of customer information. The training focuses on prevention and daily habits. It does not provide a recovery procedure for a failed connection after a password change. The facilitator directs operational problems to the service desk. Completion of the workshop is recorded in the learning register, and employees repeat the awareness session each year.",
+        "category": "Knowledge/Training",
+        "topic": "Remote access",
+        "concepts": "VPN,Remote work,Training",
+        "owner": "Nexo knowledge team",
+        "version": "1.0",
+        "review_date": "2026-10-26",
+        "source": "Original simulated course corpus",
+        "score": 0.07252245529585472
+      }
+    ],
+    "abstained": false
+  },
+  {
+    "type": "Free-form interpretation",
+    "question": "How do I restore deleted customer files after a failed backup?",
+    "expected": "The retrieved evidence should mention owner approval, an earlier successful recovery point and validation.",
+    "mode": "free-form",
+    "answer": "Evidence from the simulated Nexo knowledge base:\n[DOC007] To restore deleted customer files, the analyst first obtains approval from the designated data owner and records the requested recovery date. Locate the latest successful backup before the deletion, verify that the recovery point exists, and restore files to an isolated folder.\n\n[DOC009] Deleted customer files may be recoverable from a successful backup within the retention period. A failed backup does not contain a usable recovery point.\n\n[DOC010] During the quarterly recovery exercise, trainees restore a sample customer folder from a backup into a test location. The scenario includes one failed backup to show why a job completion check matters.",
+    "sources": [
+      {
+        "id": "DOC007",
+        "title": "File restoration operating procedure",
+        "text": "To restore deleted customer files, the analyst first obtains approval from the designated data owner and records the requested recovery date. Locate the latest successful backup before the deletion, verify that the recovery point exists, and restore files to an isolated folder. Compare file counts and checksums before the owner validates the content. A failed backup from the previous night may require an older recovery point. Document the chosen date and any missing changes in the ticket. Close the request only after the owner confirms the recovered files are usable.",
+        "category": "Policy/Process",
+        "topic": "Backup",
+        "concepts": "Backup,Recovery,Approval",
+        "owner": "Nexo knowledge team",
+        "version": "1.0",
+        "review_date": "2026-10-26",
+        "source": "Original simulated course corpus",
+        "score": 0.3216246138263411
+      },
+      {
+        "id": "DOC009",
+        "title": "Deleted files recovery FAQ",
+        "text": "Deleted customer files may be recoverable from a successful backup within the retention period. Provide the folder location, approximate deletion time, and data owner approval when opening a recovery request. A failed backup does not contain a usable recovery point. The analyst may need an earlier version and will explain which changes cannot be recovered. Files are restored to a separate folder for validation. The FAQ helps employees prepare a complete request and explains why restoring data without the owner authorization is not allowed.",
+        "category": "Knowledge/Training",
+        "topic": "Backup",
+        "concepts": "Backup,Recovery,Training",
+        "owner": "Nexo knowledge team",
+        "version": "1.0",
+        "review_date": "2026-10-26",
+        "source": "Original simulated course corpus",
+        "score": 0.21878787610532538
+      },
+      {
+        "id": "DOC010",
+        "title": "Quarterly restoration exercise",
+        "text": "During the quarterly recovery exercise, trainees restore a sample customer folder from a backup into a test location. They verify the backup date, inspect job status, obtain a simulated approval, and compare the recovered file count with the reference manifest. The scenario includes one failed backup to show why a job completion check matters. The exercise ends when a reviewer validates the restored files and records the recovery duration. The training data contains no actual customer files, and the exercise does not measure production recovery performance.",
+        "category": "Knowledge/Training",
+        "topic": "Backup",
+        "concepts": "Backup,Recovery,Training",
+        "owner": "Nexo knowledge team",
+        "version": "1.0",
+        "review_date": "2026-10-26",
+        "source": "Original simulated course corpus",
+        "score": 0.19003435596894463
+      }
+    ],
+    "abstained": false
+  },
+  {
+    "type": "Out-of-domain control",
+    "question": "What is the weather on Jupiter tomorrow?",
+    "expected": "The system should abstain because the corpus contains no relevant evidence.",
+    "mode": "abstention",
+    "answer": "I could not find sufficient evidence in the Nexo corpus. Please rephrase the question or contact the knowledge owner.",
+    "sources": [],
+    "abstained": true
+  }
+]

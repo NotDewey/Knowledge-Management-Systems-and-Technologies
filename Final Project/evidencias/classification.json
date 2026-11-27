@@ -1,0 +1,138 @@
+{
+  "train_ids": [
+    "DOC023",
+    "DOC005",
+    "DOC009",
+    "DOC028",
+    "DOC002",
+    "DOC001",
+    "DOC025",
+    "DOC027",
+    "DOC012",
+    "DOC004",
+    "DOC030",
+    "DOC018",
+    "DOC019",
+    "DOC003",
+    "DOC029",
+    "DOC007",
+    "DOC011",
+    "DOC020",
+    "DOC022",
+    "DOC013",
+    "DOC021"
+  ],
+  "test_ids": [
+    "DOC024",
+    "DOC015",
+    "DOC026",
+    "DOC016",
+    "DOC010",
+    "DOC006",
+    "DOC008",
+    "DOC014",
+    "DOC017"
+  ],
+  "rows": [
+    {
+      "id": "DOC024",
+      "truth": "Knowledge/Training",
+      "prediction": "Policy/Process"
+    },
+    {
+      "id": "DOC015",
+      "truth": "Support/Incidents",
+      "prediction": "Policy/Process"
+    },
+    {
+      "id": "DOC026",
+      "truth": "Support/Incidents",
+      "prediction": "Policy/Process"
+    },
+    {
+      "id": "DOC016",
+      "truth": "Policy/Process",
+      "prediction": "Support/Incidents"
+    },
+    {
+      "id": "DOC010",
+      "truth": "Knowledge/Training",
+      "prediction": "Knowledge/Training"
+    },
+    {
+      "id": "DOC006",
+      "truth": "Policy/Process",
+      "prediction": "Knowledge/Training"
+    },
+    {
+      "id": "DOC008",
+      "truth": "Support/Incidents",
+      "prediction": "Policy/Process"
+    },
+    {
+      "id": "DOC014",
+      "truth": "Knowledge/Training",
+      "prediction": "Policy/Process"
+    },
+    {
+      "id": "DOC017",
+      "truth": "Policy/Process",
+      "prediction": "Policy/Process"
+    }
+  ],
+  "report": {
+    "Knowledge/Training": {
+      "precision": 0.5,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.4,
+      "support": 3.0
+    },
+    "Policy/Process": {
+      "precision": 0.16666666666666666,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.2222222222222222,
+      "support": 3.0
+    },
+    "Support/Incidents": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "accuracy": 0.2222222222222222,
+    "macro avg": {
+      "precision": 0.2222222222222222,
+      "recall": 0.2222222222222222,
+      "f1-score": 0.2074074074074074,
+      "support": 9.0
+    },
+    "weighted avg": {
+      "precision": 0.2222222222222222,
+      "recall": 0.2222222222222222,
+      "f1-score": 0.2074074074074074,
+      "support": 9.0
+    }
+  },
+  "matrix": [
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      3,
+      0
+    ]
+  ],
+  "classes": [
+    "Knowledge/Training",
+    "Policy/Process",
+    "Support/Incidents"
+  ]
+}

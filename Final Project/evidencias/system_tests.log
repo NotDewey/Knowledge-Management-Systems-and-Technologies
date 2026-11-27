@@ -1,0 +1,16 @@
+test_chat_abstention (test_system.SystemTests.test_chat_abstention) ... ok
+test_chat_citations_and_grounding (test_system.SystemTests.test_chat_citations_and_grounding) ... ok
+test_chat_related_documents (test_system.SystemTests.test_chat_related_documents) ... ok
+test_classifier_no_holdout_overlap (test_system.SystemTests.test_classifier_no_holdout_overlap) ... ok
+test_duplicate_identifiers (test_system.SystemTests.test_duplicate_identifiers) ... ok
+test_flask_endpoints (test_system.SystemTests.test_flask_endpoints) ... ok
+test_invalid_inputs (test_system.SystemTests.test_invalid_inputs) ... ok
+test_missing_corpus (test_system.SystemTests.test_missing_corpus) ... ok
+test_out_of_vocabulary_query (test_system.SystemTests.test_out_of_vocabulary_query) ... ok
+test_seed_exclusion_and_top_five (test_system.SystemTests.test_seed_exclusion_and_top_five) ... ok
+test_validation_matches_actual_output (test_system.SystemTests.test_validation_matches_actual_output) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.670s
+
+OK
