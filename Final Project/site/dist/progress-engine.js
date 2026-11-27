@@ -1,0 +1,17 @@
+let M;
+function normalize(text){return String(text).normalize('NFKD').replace(/[^\x00-\x7F]/g,'').toLowerCase().replace(/[^a-z0-9\s]/g,' ');}
+function vectorize(text,model){const stop=new Set(M.stopwords),tokens=(normalize(text).match(/\b[a-z0-9]{2,}\b/g)||[]).filter(t=>!stop.has(t)),terms=[...tokens];for(let i=0;i<tokens.length-1;i++)terms.push(tokens[i]+' '+tokens[i+1]);const counts={};for(const t of terms){if(Object.hasOwn(model.vocabulary,t)){const j=model.vocabulary[t];counts[j]=(counts[j]||0)+1;}}let norm=0;for(const j in counts){counts[j]=(1+Math.log(counts[j]))*model.idf[+j];norm+=counts[j]**2;}norm=Math.sqrt(norm);for(const j in counts)counts[j]/=norm||1;return counts;}
+function dot(a,b){let score=0;for(const j in a)score+=a[j]*(b[j]||0);return score;}
+function recommend({id=null,query=null,k=5}={}){if((id===null)===(query===null))throw Error('Choose a document ID or a free-text query.');let seed=-1,v;if(id!==null){seed=M.documents.findIndex(d=>d.id===id);if(seed<0)throw Error('Unknown document ID: '+id);v=M.vectors[seed];}else{if(!query.trim())throw Error('Enter an information need.');v=vectorize(query,M);}return M.documents.map((d,i)=>({...d,score:dot(v,M.vectors[i]),index:i})).filter(d=>d.index!==seed).sort((a,b)=>b.score-a.score||a.id.localeCompare(b.id)).slice(0,k);}
+function classify(text){if(!text.trim())throw Error('Enter document text.');const c=M.classifier,v=vectorize(text,c),logits=c.coefficients.map((a,i)=>Object.keys(v).reduce((n,j)=>n+a[+j]*v[j],c.intercept[i])),max=Math.max(...logits),ex=logits.map(a=>Math.exp(a-max)),sum=ex.reduce((a,b)=>a+b,0);return c.classes.map((category,i)=>({category,probability:ex[i]/sum})).sort((a,b)=>b.probability-a.probability);}
+
+// END SHARED MODEL FUNCTIONS
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function runSearch(){const q=$('query').value;const hits=recommend({query:q});$('search-result').innerHTML='<p class="input-note">Query: '+esc(q)+'</p><table><thead><tr><th>ID / document</th><th>Cosine</th></tr></thead><tbody>'+hits.map(d=>'<tr><td><strong>'+d.id+'</strong> '+esc(d.title)+'</td><td>'+d.score.toFixed(6)+'</td></tr>').join('')+'</tbody></table>';if(hits.every(d=>d.score===0))$('search-note').textContent='No query terms matched the corpus. Rephrase the query.';else $('search-note').textContent='Scores indicate lexical similarity. Read the source before applying an instruction.';}
+function runClassification(){const input=$('text').value,r=classify(input);$('classify-result').innerHTML='<p class="input-note">Predicted category</p><h3>'+esc(r[0].category)+'</h3>'+r.map(x=>'<div class="prob">'+esc(x.category)+'<span>'+(100*x.probability).toFixed(1)+'%</span></div>').join('')+'<p class="small">Uncalibrated probabilities. Human review required.</p>';}
+function safe(f){try{$('error').textContent='';f();}catch(e){$('error').textContent=e.message;}}
+$('search-form').addEventListener('submit',e=>{e.preventDefault();safe(runSearch)});
+$('classify-form').addEventListener('submit',e=>{e.preventDefault();safe(runClassification)});
+try{const r=await fetch('progress-model.json');if(!r.ok)throw Error('Model could not be loaded');M=await r.json();$('status').textContent=M.documents.length+' documents / 3 categories / '+Object.keys(M.vocabulary).length+' features';safe(runSearch);safe(runClassification);}catch(e){$('error').textContent=e.message;}
